@@ -1,0 +1,10 @@
+{
+  "name": "taskos-pro-frontend",
+  "version": "1.0.0",
+  "description": "Maurya Babita TaskOS Pro Frontend",
+  "scripts": {
+    "start": "echo EXPLORER index.html && start index.html || open index.html",
+    "dev": "echo EXPLORER index.html && start index.html || open index.html",
+    "help": "echo 'TO START: Just open index.html in your browser!'"
+  }
+}
